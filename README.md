@@ -1,53 +1,83 @@
-# Firebase Authentication Project
+# Firebase Authentication with React
 
-## Project Overview
-
-This is a React-based authentication application integrated with Firebase Authentication. The application allows users to register and log in using Email and Password, Google, and GitHub authentication.
+A React application demonstrating Firebase Authentication with email/password, Google, and GitHub sign-in.
 
 ## Student Information
 
-- **Student Name:** SUMIT BARUA
-- **Student ID:** C243065
-- **Course Name:** Tools and Technologies for Internet Programming
-- **Project Title:** Firebase Authentication
+| Field | Details |
+|---|---|
+| Name | Sumit Barua |
+| Student ID | C243065 |
+| Course | Tools and Technologies for Internet Programming |
+| Project | Firebase Authentication |
 
 ## Features
 
-- User Registration with Email and Password
-- Login with Email and Password
-- Google Authentication
-- GitHub Authentication
-- Authentication State Management
-- User Session Persistence
-- Logout Functionality
-- React Context API Integration
+- Register and sign in with email and password
+- Sign in with Google
+- Sign in with GitHub
+- Persist authentication state
+- Protect application routes
+- Sign out
+- Manage authentication state with React Context
 
-## Technologies Used
+## Tech Stack
 
-- React.js
+- React
 - JavaScript
 - Firebase Authentication
-- React Router DOM
+- React Router
 - React Context API
-- React Icons
+- Vite
 - CSS
 
-## Authentication Methods
+## Getting Started
 
-### 1. Email and Password
-Users can create an account and log in using their email address and password.
+### 1. Clone the repository
 
-### 2. Google Authentication
-Users can authenticate using their Google accounts.
+```bash
+git clone https://github.com/Sumit45-star/firebase-auth-basic.git
+cd firebase-auth-basic
+```
 
-### 3. GitHub Authentication
-Users can authenticate using their GitHub accounts through Firebase OAuth integration.
+### 2. Install dependencies
+
+```bash
+npm install
+```
+
+### 3. Configure Firebase
+
+Create a Firebase project and register a Web App. In Firebase Console, enable:
+
+- Email/Password
+- Google
+- GitHub
+
+Update the Firebase web app configuration in:
+
+`src/firebase/firebase.config.js`
+
+For OAuth providers, also configure the required provider credentials and authorized domains in Firebase Console. Never commit service-account private keys or other server-side secrets.
+
+### 4. Start the development server
+
+```bash
+npm run dev
+```
+
+Open the local URL printed by Vite, usually `http://localhost:5173`.
+
+### 5. Build for production
+
+```bash
+npm run build
+```
 
 ## Project Structure
 
 ```text
 firebase-auth-basic/
-│
 ├── public/
 ├── src/
 │   ├── components/
@@ -57,7 +87,6 @@ firebase-auth-basic/
 │   │   └── AuthProvider.jsx
 │   ├── App.jsx
 │   └── main.jsx
-│
 ├── index.html
 ├── package.json
 ├── package-lock.json
@@ -65,52 +94,10 @@ firebase-auth-basic/
 └── README.md
 ```
 
-## Installation and Setup
-
-### Step 1: Clone Repository
-
-```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-```
-
-### Step 2: Navigate to Project
-
-```bash
-cd firebase-auth-basic
-```
-
-### Step 3: Install Dependencies
-
-```bash
-npm install
-```
-
-### Step 4: Configure Firebase
-
-Create a Firebase project and register a Web App.
-
-Enable these authentication providers in Firebase Console:
-
-- Email/Password
-- Google
-- GitHub
-
-Add your Firebase configuration to:
-
-`src/firebase/firebase.config.js`
-
-### Step 5: Run the Application
-
-```bash
-npm run dev
-```
-
-Open the local development URL provided by Vite.
-
 ## Learning Outcomes
 
-Through this project, I learned how to integrate Firebase Authentication with React, implement multiple authentication providers, manage authentication states using Context API, and handle user login and logout functionality.
+This project provided practical experience with Firebase Authentication, OAuth sign-in providers, React Context, route protection, and user session management.
 
 ## Repository
 
-GitHub Repository: YOUR_GITHUB_REPOSITORY_URL
+[View the source code on GitHub](https://github.com/Sumit45-star/firebase-auth-basic)
