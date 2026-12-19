@@ -2,15 +2,6 @@
 
 A React application demonstrating Firebase Authentication with email/password, Google, and GitHub sign-in.
 
-## Student Information
-
-| Field | Details |
-|---|---|
-| Name | Sumit Barua |
-| Student ID | C243065 |
-| Course | Tools and Technologies for Internet Programming |
-| Project | Firebase Authentication |
-
 ## Features
 
 - Register and sign in with email and password
